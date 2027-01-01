@@ -5,16 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Blake Middle School Lunch
 BEGIN:VEVENT
-UID:blake-middle-school-20260902@github
-DTSTAMP:20260930T123756Z
-DTSTART;VALUE=DATE:20260902
-DTEND;VALUE=DATE:20260903
-SUMMARY:MS Lunch: Build Your Own Pasta Bar
-DESCRIPTION:Build Your Own Pasta Bar\nMeat Sauce\nV-Marinara\nV-Alfredo S
- auce\nGarlic Green Beans\nChocolate Chip Cookie
-LOCATION:The Blake School
-END:VEVENT
-BEGIN:VEVENT
 UID:blake-middle-school-20260903@github
 DTSTAMP:20260930T123756Z
 DTSTART;VALUE=DATE:20260903
@@ -820,6 +810,214 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:MS Lunch: WINTER BREAK
 DESCRIPTION:WINTER BREAK
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270101@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:MS Lunch: WINTER BREAK
+DESCRIPTION:WINTER BREAK
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270104@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:MS Lunch: Warm Ham and Cheese
+DESCRIPTION:Warm Ham and Cheese\nCroissant\nV-Caprese Croissant\nKettle P
+ otato Chips\nPeas\nIce Cream Cone
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270105@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:MS Lunch: Cavatappi Stroganoff
+DESCRIPTION:Cavatappi Stroganoff\nV-Pasta Primavera\nSweet Corn\nPizza Da
+ y\nDessert Pizza
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270106@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:MS Lunch: French Toast
+DESCRIPTION:French Toast\nSausage\nVegan Sausage\nOatmeal\nApple Cinnamon
+  Muffin
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270107@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:MS Lunch: Lemon Herb Salmon
+DESCRIPTION:Lemon Herb Salmon\nV-Lemon Herb Paneer\nCreamy Polenta\nSaute
+ ed Spinach\nPizza Day\nChocolate Chip Cookie
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270108@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:MS Lunch: Adobo Chicken Sandwich
+DESCRIPTION:Adobo Chicken Sandwich\nV-Black Bean Burger\nTater Tots\nRoas
+ ted Zucchini\nApple Empanada
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270111@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:MS Lunch: Sante Fe Rice Bowl
+DESCRIPTION:Sante Fe Rice Bowl\nCarnitas\nV-Black Beans\nCorn and Peppers
+ \nChurro
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270112@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:MS Lunch: Chicago Warm Beef Sandwich
+DESCRIPTION:Chicago Warm Beef Sandwich\nV-Vegan Meatball Sandwich\nFrench
+  Fries\nPeppers and Onions\nPizza Day\nFrozen Treat
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270113@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:MS Lunch: Chicken Quesdadilla
+DESCRIPTION:Chicken Quesdadilla\nV-Refried Bean Quesadilla\nCilantro Lime
+  Rice\nAvocado Crema\nSnickerdoodle
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270114@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:MS Lunch: Cumin and Chili Crusted
+DESCRIPTION:Cumin and Chili Crusted\nChicken\nV-Cumin and Chili Crusted\n
+ Tofu\nRoasted Sweet Potatoes\nPlantains\nPizza Day\nBrookie
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270115@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:MS Lunch: Pasta Bar
+DESCRIPTION:Pasta Bar\nMeat Sauce\nV-Marinara\nv-Alfredo Sauce\nGarlic Gr
+ een Beans\nTiramisu
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270118@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:MS Lunch: MARTIN LUTHER KING JR
+DESCRIPTION:MARTIN LUTHER KING JR\nHOLIDAY
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270119@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:MS Lunch: Beef Rendang
+DESCRIPTION:Beef Rendang\nV-Paneer Rendang\nBasmati Rice\nStewed Carrots\
+ nPizza Day\nChocolate Cake
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270120@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:MS Lunch: Build Your Own Mac and
+DESCRIPTION:Build Your Own Mac and\nCheese Bar\nTempura Chicken\nBroccoli
+ \nBacon Bits\nBanana Pudding
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270121@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:MS Lunch: Asian Pork Loin
+DESCRIPTION:Asian Pork Loin\nV-Asian Garlic Tofu\nBrown Rice\nStir Fry Ve
+ getables\nPizza Day\nFortune Cookie
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270122@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:MS Lunch: Baja Fish Tacos
+DESCRIPTION:Baja Fish Tacos\nV-Chickpea Taco\nOxaca Rice\nToppings\nTres 
+ Leches Cake
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270125@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:MS Lunch: Indian Butter Chicken
+DESCRIPTION:Indian Butter Chicken\nIndian Butter Tofu and\nChickpeas\nBas
+ mati Rice\nPeas\nIce Cream Treat
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270126@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:MS Lunch: Apple Cider Braised Ham
+DESCRIPTION:Apple Cider Braised Ham\nApple Cider Braised Seitan\nMased Po
+ tatoes\nCorn\nPizza Day\nApple Crisp
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270127@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:MS Lunch: Beef Barilla Taco
+DESCRIPTION:Beef Barilla Taco\nV-Barilla Plantain Taco\nQueso Fresco\nGua
+ camole\nPico de Gallo\nChocolate Caramel Pretzel\nBark
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270128@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:MS Lunch: Tortilla Crusted White Fish
+DESCRIPTION:Tortilla Crusted White Fish\nV-Tortilla Crusted Halloumi\nChi
+ michurri Orzo Pilaf\nCitrus Corn and Tomato Salad\nPizza Day\nChurro
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-middle-school-20270129@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:MS Lunch: Chicken Pot Pie
+DESCRIPTION:Chicken Pot Pie\nV-Roasted Vegetable Pot Pie\nAsparagus\nOatm
+ eal Raisin Cookie
 LOCATION:The Blake School
 END:VEVENT
 END:VCALENDAR

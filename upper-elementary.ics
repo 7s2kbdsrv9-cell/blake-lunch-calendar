@@ -5,15 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Blake Upper Elementary Lunch
 BEGIN:VEVENT
-UID:blake-upper-elementary-20260902@github
-DTSTAMP:20260930T123756Z
-DTSTART;VALUE=DATE:20260902
-DTEND;VALUE=DATE:20260903
-SUMMARY:UE Lunch: Pasta with Red Sauce
-DESCRIPTION:Pasta with Red Sauce\nGreen Beans
-LOCATION:The Blake School
-END:VEVENT
-BEGIN:VEVENT
 UID:blake-upper-elementary-20260903@github
 DTSTAMP:20260930T123756Z
 DTSTART;VALUE=DATE:20260903
@@ -787,6 +778,207 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:UE Lunch: WINTER BREAK
 DESCRIPTION:WINTER BREAK
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270101@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:UE Lunch: WINTER BREAK
+DESCRIPTION:WINTER BREAK
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270104@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:UE Lunch: Warm Ham and Cheese
+DESCRIPTION:Warm Ham and Cheese\nCroissant\nV-Caprese Croissant\nKettle P
+ otato Chips\nPeas
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270105@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:UE Lunch: Cavatappi Stroganoff
+DESCRIPTION:Cavatappi Stroganoff\nV-Pasta Primavera\nSweet Corn
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270106@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:UE Lunch: French Toast
+DESCRIPTION:French Toast\nSausage\nVegan Sausage\nOatmeal
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270107@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:UE Lunch: Lemon Herb Salmon
+DESCRIPTION:Lemon Herb Salmon\nV-Lemon Herb Paneer\nCreamy Polenta\nSaute
+ ed Spinach\nChocolate Chip Cookie
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270108@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:UE Lunch: Adobo Chicken Sandwich
+DESCRIPTION:Adobo Chicken Sandwich\nV-Black Bean Burger\nTater Tots\nRoas
+ ted Zucchini
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270111@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:UE Lunch: Sante Fe Rice Bowl
+DESCRIPTION:Sante Fe Rice Bowl\nCarnitas\nV-Black Beans\nCorn and Peppers
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270112@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:UE Lunch: Chicago Warm Beef Sandwich
+DESCRIPTION:Chicago Warm Beef Sandwich\nV-Vegan Meatball Sandwich\nFrench
+  Fries\nPeppers and Onions
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270113@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:UE Lunch: Chicken Quesdadilla
+DESCRIPTION:Chicken Quesdadilla\nV-Refried Bean Quesadilla\nCilantro Lime
+  Rice\nAvocado Crema
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270114@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:UE Lunch: Cumin and Chili Crusted
+DESCRIPTION:Cumin and Chili Crusted\nChicken\nV-Cumin and Chili Crusted\n
+ Tofu\nRoasted Sweet Potatoes\nPlantains\nBrookie
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270115@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:UE Lunch: Pasta Bar
+DESCRIPTION:Pasta Bar\nMeat Sauce\nV-Marinara\nv-Alfredo Sauce\nGarlic Gr
+ een Beans
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270118@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:UE Lunch: MARTIN LUTHER KING JR
+DESCRIPTION:MARTIN LUTHER KING JR\nHOLIDAY
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270119@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:UE Lunch: Beef Rendang
+DESCRIPTION:Beef Rendang\nV-Paneer Rendang\nBasmati Rice\nStewed Carrots
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270120@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:UE Lunch: Build Your Own Mac and
+DESCRIPTION:Build Your Own Mac and\nCheese Bar\nTempura Chicken\nBroccoli
+ \nBacon Bits
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270121@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:UE Lunch: Asian Pork Loin
+DESCRIPTION:Asian Pork Loin\nV-Asian Garlic Tofu\nBrown Rice\nStir Fry Ve
+ getables\nFortune Cookie
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270122@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:UE Lunch: Baja Fish Tacos
+DESCRIPTION:Baja Fish Tacos\nV-Chickpea Taco\nOxaca Rice\nToppings
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270125@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:UE Lunch: Indian Butter Chicken
+DESCRIPTION:Indian Butter Chicken\nIndian Butter Tofu and\nChickpeas\nBas
+ mati Rice\nPeas
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270126@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:UE Lunch: Apple Cider Braised Ham
+DESCRIPTION:Apple Cider Braised Ham\nApple Cider Braised Seitan\nMased Po
+ tatoes\nCorn
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270127@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:UE Lunch: Cheese Pizza
+DESCRIPTION:Cheese Pizza\nPepperoni Pizza\nCorn
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270128@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:UE Lunch: Tortilla Crusted White Fish
+DESCRIPTION:Tortilla Crusted White Fish\nV-Tortilla Crusted Halloumi\nChi
+ michurri Orzo Pilaf\nCitrus Corn and Tomato Salad\nChurro
+LOCATION:The Blake School
+END:VEVENT
+BEGIN:VEVENT
+UID:blake-upper-elementary-20270129@github
+DTSTAMP:20270101T195051Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:UE Lunch: Chicken Pot Pie
+DESCRIPTION:Chicken Pot Pie\nV-Roasted Vegetable Pot Pie\nAsparagus
 LOCATION:The Blake School
 END:VEVENT
 END:VCALENDAR
